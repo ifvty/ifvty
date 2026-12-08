@@ -60,7 +60,6 @@ muhammed@egypt:~$ cat location.txt
 muhammed@egypt:~$ echo $STATUS
 › 🟢 Always learning, building & exploring new technologies.
 ```
----
 ```java
 public class Mohamed implements Developer {
 
