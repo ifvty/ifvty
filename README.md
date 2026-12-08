@@ -64,6 +64,9 @@ public class Mohamed implements Developer {
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ifvty&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:0072FF&height=120&section=footer&animation=fadeIn" alt="footer" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=ifvty&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ifvty&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
+
