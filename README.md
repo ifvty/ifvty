@@ -5,17 +5,17 @@
 <!-- IDE Coding Animation -->
 <table align="center">
   <tr>
-    <td align="left">
+    <td align="left" bgcolor="#000000">
       🔴 🟡 🟢    <b>Main.java</b>  —  <i>IntelliJ IDEA</i>
     </td>
   </tr>
   <tr>
-    <td align="center">
-      <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=15&duration=1600&pause=1500&color=89DCEB&background=1E1E2E¢er=false&vCenter=false&multiline=true&repeat=true&width=760&height=285&lines=public+final+class+Main+extends+JavaPlugin+%7B;%C2%A0%C2%A0%C2%A0%C2%A0%40Override;%C2%A0%C2%A0%C2%A0%C2%A0public+void+onEnable()%7B;%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0getServer().getPluginManager().registerEvents(new+PlayerListener(),+this);%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0getLogger().info(%22Plugin+enabled!%22);%C2%A0%C2%A0%C2%A0%C2%A0%7D;;%C2%A0%C2%A0%C2%A0%C2%A0public+void+monitorServers()%7B;%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0LogLens.parse(%22access.log%22);%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0PulseGuard.watch(%22nginx%22,+%22mysql%22);%C2%A0%C2%A0%C2%A0%C2%A0%7D;%7D" alt="Java IDE Typing Animation" />
+    <td align="center" bgcolor="#000000">
+      <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=15&duration=1600&pause=1500&color=89DCEB&background=000000¢er=false&vCenter=false&multiline=true&repeat=true&width=760&height=285&lines=public+final+class+Main+extends+JavaPlugin+%7B;%C2%A0%C2%A0%C2%A0%C2%A0%40Override;%C2%A0%C2%A0%C2%A0%C2%A0public+void+onEnable()%7B;%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0getServer().getPluginManager().registerEvents(new+PlayerListener(),+this);%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0getLogger().info(%22Plugin+enabled!%22);%C2%A0%C2%A0%C2%A0%C2%A0%7D;;%C2%A0%C2%A0%C2%A0%C2%A0public+void+monitorServers()%7B;%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0LogLens.parse(%22access.log%22);%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0PulseGuard.watch(%22nginx%22,+%22mysql%22);%C2%A0%C2%A0%C2%A0%C2%A0%7D;%7D" alt="Java IDE Typing Animation" />
     </td>
   </tr>
   <tr>
-    <td align="right">
+    <td align="right" bgcolor="#000000">
       <code>🟢 Java 21</code>  |  <code>UTF-8</code>  |  <code>4 spaces</code>  |  <code>🌿 main</code>
     </td>
   </tr>
