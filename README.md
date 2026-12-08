@@ -47,7 +47,20 @@
 ---
 
 ## 🚀 About Me
+```bash
+muhammed@egypt:~$ whoami
+› Java Developer passionate about building tools and systems that solve real problems.
 
+muhammed@egypt:~$ cat focus.txt
+› Java · Kotlin · Backend Development · Minecraft Plugins · Server Monitoring
+
+muhammed@egypt:~$ cat location.txt
+› Egypt 🇪🇬
+
+muhammed@egypt:~$ echo $STATUS
+› 🟢 Always learning, building & exploring new technologies.
+```
+---
 ```java
 public class Mohamed implements Developer {
 
@@ -66,37 +79,18 @@ public class Mohamed implements Developer {
     }
 }
 ```
-```bash
-muhammed@egypt:~$ whoami
-› Java Developer passionate about building tools and systems that solve real problems.
-
-muhammed@egypt:~$ cat focus.txt
-› Java · Kotlin · Backend Development · Minecraft Plugins · Server Monitoring
-
-muhammed@egypt:~$ cat location.txt
-› Egypt 🇪🇬
-
-muhammed@egypt:~$ echo $STATUS
-› 🟢 Always learning, building & exploring new technologies.
-```
-
-
 - 🎮 I develop **Minecraft plugins** with the **Paper API**, targeting multiple server versions.
 - 🔍 I build **Java tools** that make servers easier to understand and operate: log analysis, health checks, alerting and runbooks.
 
 ---
-
 ## 🏗️ Featured Projects
-
 | Project | Description |
 |---|---|
 | [**LogLens** 🔍](https://github.com/ifvty/loglense) | Java CLI that parses Apache/Nginx access logs, aggregates errors by **status code** and **endpoint**, and stores the results in **MySQL**. |
 | [**PulseGuard** 💓](https://github.com/ifvty/PulseGuard) | Zero-dependency Java health monitor for a Linux VPS. Watches services, disk, memory and load, sends **Telegram / Discord / Slack** alerts, and ships with an incident **runbook**. |
 
 ---
-
 ## 📈 GitHub Analytics
-
 ![Profile views](https://komarev.com/ghpvc/?username=ifvty&color=0072FF&style=for-the-badge&label=PROFILE+VIEWS)
 
 <p align="center">
