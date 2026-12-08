@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=800&color=00C6FF&center=true&vCenter=true&width=700&height=60&lines=Building+Java+tools+for+real+servers;Writing+Minecraft+plugins+with+the+Paper+API;Parsing+logs%2C+watching+services%2C+sending+alerts" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1200&color=00C6FF&center=true&vCenter=true&repeat=true&width=900&height=60&lines=System.out.println%28%22Building+Java+tools+for+real+servers%22%29%3B;getServer%28%29.getPluginManager%28%29.registerEvents%28listener%2C+this%29%3B;LogLens.parse%28%22access.log%22%29.groupBy%28status%2C+endpoint%29%3B;if+%28service.isDown%28%29%29+alert.send%28%22nginx+is+down%22%29%3B" alt="Typing SVG" />
   </a>
 </p>
 
