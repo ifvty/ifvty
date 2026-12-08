@@ -3,36 +3,27 @@
 </p>
 
 <!-- IDE Coding Animation -->
-<table align="center" width="100%" border="0" cellpadding="0" cellspacing="0">
-<tr>
-<td bgcolor="#1e1e2e">
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:0072FF&height=250§ion=header&text=Muhammed&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Java%20%7C%20Software%20Engineer%20%7C%20Server%20Monitoring&descSize=18&descAlignY=55" alt="header" />
+</p>
 
-<table width="100%" border="0" cellpadding="10" cellspacing="0">
-<tr>
-<td bgcolor="#181825">
-<font color="#f38ba8">●</font> <font color="#f9e2af">●</font> <font color="#a6e3a1">●</font>
-&nbsp;&nbsp; <font color="#cdd6f4">Main.java</font>
-&nbsp;&nbsp; <font color="#6c7086">—</font>
-&nbsp; <font color="#89b4fa">IntelliJ IDEA</font>
-</td>
-</tr>
-<tr>
-<td align="center" bgcolor="#1e1e2e">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=1000&color=89DCEB&center=true&vCenter=true&multiline=true&repeat=true&width=850&height=210&lines=public+final+class+Main+extends+JavaPlugin+%7B;++++%40Override;++++public+void+onEnable%28%29+%7B;++++++++getServer%28%29.getPluginManager%28%29;++++++++++++.registerEvents%28new+PlayerListener%28%29%2C+this%29%3B;++++++++getLogger%28%29.info%28%22Plugin+enabled%21%22%29%3B;++++%7D;++++public+void+monitorServers%28%29+%7B;++++++++LogLens.parse%28%22access.log%22%29%3B;++++++++PulseGuard.monitor%28%22nginx%22%29%3B;++++%7D;%7D" alt="Java IDE Typing Animation" />
-</td>
-</tr>
-<tr>
-<td bgcolor="#181825">
-<font color="#a6e3a1">●</font> <font color="#a6adc8">Java</font>
-&nbsp;&nbsp;&nbsp; <font color="#6c7086">UTF-8</font>
-&nbsp;&nbsp;&nbsp; <font color="#6c7086">4 spaces</font>
-&nbsp;&nbsp;&nbsp; <font color="#89b4fa">Git</font>
-</td>
-</tr>
-</table>
-
-</td>
-</tr>
+<!-- IDE Coding Animation -->
+<table align="center" width="100%">
+  <tr>
+    <td align="left" bgcolor="#181825">
+      🔴 🟡 🟢    <b>Main.java</b>  —  <i>IntelliJ IDEA</i>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" bgcolor="#1e1e2e">
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=1600&pause=1500&color=89DCEB&background=1E1E2E¢er=false&vCenter=false&multiline=true&repeat=true&width=780&height=285&lines=public+final+class+Main+extends+JavaPlugin+%7B;%C2%A0%C2%A0%C2%A0%C2%A0%40Override;%C2%A0%C2%A0%C2%A0%C2%A0public+void+onEnable()+%7B;%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0getServer().getPluginManager().registerEvents(new+PlayerListener()%2C+this)%3B;%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0getLogger().info(%22Plugin+enabled!%22)%3B;%C2%A0%C2%A0%C2%A0%C2%A0%7D;;%C2%A0%C2%A0%C2%A0%C2%A0public+void+monitorServers()+%7B;%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0LogLens.parse(%22%2Fvar%2Flog%2Fnginx%2Faccess.log%22)%3B;%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0PulseGuard.watch(%22nginx%22%2C+%22mysql%22)%3B;%C2%A0%C2%A0%C2%A0%C2%A0%7D;%7D" alt="Java IDE Typing Animation" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right" bgcolor="#181825">
+      <code>🟢 Java 21</code>  |  <code>UTF-8</code>  |  <code>4 spaces</code>  |  <code>🌿 main</code>
+    </td>
+  </tr>
 </table>
 
 ---
