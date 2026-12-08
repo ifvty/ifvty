@@ -1,12 +1,6 @@
  <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:0072FF&height=250&section=header&text=Muhammed&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Java%20%7C%20Software%20Engineer%20%7C%20Server%20Monitoring&descSize=18&descAlignY=55" alt="header" />
 </p>
-
-<!-- IDE Coding Animation -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:0072FF&height=250§ion=header&text=Muhammed&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Java%20%7C%20Software%20Engineer%20%7C%20Server%20Monitoring&descSize=18&descAlignY=55" alt="header" />
-</p>
-
 <!-- IDE Coding Animation -->
 <table align="center" width="100%">
   <tr>
