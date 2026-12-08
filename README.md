@@ -52,7 +52,7 @@ muhammed@egypt:~$ whoami
 › Java Developer passionate about building tools and systems that solve real problems.
 
 muhammed@egypt:~$ cat focus.txt
-› Java · Kotlin · Backend Development · Minecraft Plugins · Server Monitoring
+› Java · Kotlin · Backend Development · Server Monitoring
 
 muhammed@egypt:~$ cat location.txt
 › Egypt 🇪🇬
