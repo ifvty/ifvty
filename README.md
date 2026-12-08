@@ -8,15 +8,29 @@
   </a>
 </p>
 
-### 🛠️ Tech Stack
+---
 
+## 🛠️ Tech Stack
+
+**Languages**<br>
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=1a1a2e)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=1a1a2e)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white&labelColor=1a1a2e)
+
+**Minecraft**<br>
+![Spigot/Paper](https://img.shields.io/badge/Spigot%2FPaper_API-ED8106?style=for-the-badge&logo=spigotmc&logoColor=white&labelColor=1a1a2e)
+
+**Build Tools**<br>
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white&labelColor=1a1a2e)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white&labelColor=1a1a2e)
+
+**Databases**<br>
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white&labelColor=1a1a2e)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white&labelColor=1a1a2e)
+
+**Tools**<br>
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white&labelColor=1a1a2e)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black&labelColor=1a1a2e)
-![PaperMC](https://img.shields.io/badge/PaperMC-API-3B7DD8?style=for-the-badge&logo=papermc&logoColor=white&labelColor=1a1a2e)
 
 ---
 
@@ -25,7 +39,7 @@
 ```java
 public class Mohamed implements Developer {
 
-    private final String[] languages = {"Java"};
+    private final String[] languages = {"Java", "Kotlin", "Dart"};
     private final String[] interests = {
         "Minecraft plugins",
         "Backend tools",
