@@ -46,7 +46,7 @@
 
 ---
 
-## 🚀 About Me
+## `> whoami`
 ```bash
 muhammed@egypt:~$ whoami
 › Java Developer passionate about building tools and systems that solve real problems.
