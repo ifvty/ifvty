@@ -14,22 +14,22 @@
 <h3 align="center">🛠️ Tech Stack</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-FF7139?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=1a1a2e" alt="Java" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=1a1a2e" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white&labelColor=1a1a2e" alt="Dart" />
-  <img src="https://img.shields.io/badge/Spigot%2FPaper-ED8106?style=for-the-badge&logo=spigotmc&logoColor=white&labelColor=1a1a2e" alt="Spigot/Paper" />
+  <img src="https://img.shields.io/badge/Java-1A1B27?style=for-the-badge&logo=openjdk&logoColor=FF7139&labelColor=14151F" alt="Java" />
+  <img src="https://img.shields.io/badge/Kotlin-1A1B27?style=for-the-badge&logo=kotlin&logoColor=7F52FF&labelColor=14151F" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Dart-1A1B27?style=for-the-badge&logo=dart&logoColor=0175C2&labelColor=14151F" alt="Dart" />
+  <img src="https://img.shields.io/badge/Spigot%2FPaper-1A1B27?style=for-the-badge&logo=spigotmc&logoColor=ED8106&labelColor=14151F" alt="Spigot/Paper" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white&labelColor=1a1a2e" alt="MySQL" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white&labelColor=1a1a2e" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white&labelColor=1a1a2e" alt="Gradle" />
-  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white&labelColor=1a1a2e" alt="Maven" />
+  <img src="https://img.shields.io/badge/MySQL-1A1B27?style=for-the-badge&logo=mysql&logoColor=4479A1&labelColor=14151F" alt="MySQL" />
+  <img src="https://img.shields.io/badge/SQLite-1A1B27?style=for-the-badge&logo=sqlite&logoColor=38BDF8&labelColor=14151F" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Gradle-1A1B27?style=for-the-badge&logo=gradle&logoColor=22C55E&labelColor=14151F" alt="Gradle" />
+  <img src="https://img.shields.io/badge/Maven-1A1B27?style=for-the-badge&logo=apachemaven&logoColor=C71A36&labelColor=14151F" alt="Maven" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white&labelColor=1a1a2e" alt="Git" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black&labelColor=1a1a2e" alt="Linux" />
+  <img src="https://img.shields.io/badge/Git-1A1B27?style=for-the-badge&logo=git&logoColor=F05032&labelColor=14151F" alt="Git" />
+  <img src="https://img.shields.io/badge/Linux-1A1B27?style=for-the-badge&logo=linux&logoColor=FCC624&labelColor=14151F" alt="Linux" />
 </p>
 
 ---
