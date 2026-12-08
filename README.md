@@ -1,12 +1,39 @@
-<p align="center">
+ <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:0072FF&height=250&section=header&text=Muhammed&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Java%20%7C%20Software%20Engineer%20%7C%20Server%20Monitoring&descSize=18&descAlignY=55" alt="header" />
 </p>
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1200&color=00C6FF&center=true&vCenter=true&repeat=true&width=900&height=60&lines=System.out.println%28%22Building+Java+tools+for+real+servers%22%29%3B;getServer%28%29.getPluginManager%28%29.registerEvents%28listener%2C+this%29%3B;LogLens.parse%28%22access.log%22%29.groupBy%28status%2C+endpoint%29%3B;if+%28service.isDown%28%29%29+alert.send%28%22nginx+is+down%22%29%3B" alt="Typing SVG" />
-  </a>
-</p>
+<!-- IDE Coding Animation -->
+<table align="center" width="100%" border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td bgcolor="#1e1e2e">
+
+<table width="100%" border="0" cellpadding="10" cellspacing="0">
+<tr>
+<td bgcolor="#181825">
+<font color="#f38ba8">●</font> <font color="#f9e2af">●</font> <font color="#a6e3a1">●</font>
+&nbsp;&nbsp; <font color="#cdd6f4">Main.java</font>
+&nbsp;&nbsp; <font color="#6c7086">—</font>
+&nbsp; <font color="#89b4fa">IntelliJ IDEA</font>
+</td>
+</tr>
+<tr>
+<td align="center" bgcolor="#1e1e2e">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=1000&color=89DCEB&center=true&vCenter=true&multiline=true&repeat=true&width=850&height=210&lines=public+final+class+Main+extends+JavaPlugin+%7B;++++%40Override;++++public+void+onEnable%28%29+%7B;++++++++getServer%28%29.getPluginManager%28%29;++++++++++++.registerEvents%28new+PlayerListener%28%29%2C+this%29%3B;++++++++getLogger%28%29.info%28%22Plugin+enabled%21%22%29%3B;++++%7D;++++public+void+monitorServers%28%29+%7B;++++++++LogLens.parse%28%22access.log%22%29%3B;++++++++PulseGuard.monitor%28%22nginx%22%29%3B;++++%7D;%7D" alt="Java IDE Typing Animation" />
+</td>
+</tr>
+<tr>
+<td bgcolor="#181825">
+<font color="#a6e3a1">●</font> <font color="#a6adc8">Java</font>
+&nbsp;&nbsp;&nbsp; <font color="#6c7086">UTF-8</font>
+&nbsp;&nbsp;&nbsp; <font color="#6c7086">4 spaces</font>
+&nbsp;&nbsp;&nbsp; <font color="#89b4fa">Git</font>
+</td>
+</tr>
+</table>
+
+</td>
+</tr>
+</table>
 
 ---
 
