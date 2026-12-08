@@ -67,6 +67,23 @@ public class Mohamed implements Developer {
 }
 ```
 
+## `> whoami`
+
+```bash
+muhammed@egypt:~$ whoami
+› Java Developer passionate about building tools and systems that solve real problems.
+
+muhammed@egypt:~$ cat focus.txt
+› Java · Kotlin · Backend Development · Minecraft Plugins · Server Monitoring
+
+muhammed@egypt:~$ cat location.txt
+› Egypt 🇪🇬
+
+muhammed@egypt:~$ echo $STATUS
+› 🟢 Always learning, building & exploring new technologies.
+```
+
+
 - 🎮 I develop **Minecraft plugins** with the **Paper API**, targeting multiple server versions.
 - 🔍 I build **Java tools** that make servers easier to understand and operate: log analysis, health checks, alerting and runbooks.
 
