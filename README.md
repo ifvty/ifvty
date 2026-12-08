@@ -60,10 +60,9 @@ public class Mohamed implements Developer {
 ![Profile views](https://komarev.com/ghpvc/?username=ifvty&color=0072FF&style=for-the-badge&label=PROFILE+VIEWS)
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ifvty&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ifvty&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=ifvty&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ifvty&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
-
 
 <p align="center">
   <img height="170" src="https://github-stats-extended.vercel.app/api?username=ifvty&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
